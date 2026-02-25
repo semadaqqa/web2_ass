@@ -1,0 +1,624 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soft Skin</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="node_modules/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg py-3" style="background-color:#8FA63B;">
+  <div class="container">
+
+    <!-- Logo -->
+    <a class="navbar-brand text-white  fs-3" href="#">                  
+      SoftSkin
+    </a>      
+    
+    <!-- Links -->
+    <div class="collapse navbar-collapse" id="mainNavbar">
+
+      
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item">
+          <a class="nav-link text-white" href="#">Learn</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white" href="#">Explore</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white" href="#">Contact</a>
+        </li>
+      </ul>
+
+      <!-- Right Side -->
+      <ul class="navbar-nav  align-items-center">
+
+        <!-- Cart -->
+        <li class="nav-item me-3">
+          <a class="nav-link text-white position-relative" href="#">
+            <i class="bi bi-cart3"></i> Cart
+          </a>
+        </li>
+
+        <!-- Language -->
+        <li class="nav-item me-3">
+          <a class="nav-link text-white d-flex align-items-center" href="#">
+            <i class="bi bi-globe-americas"></i>EN
+          </a>
+        </li>
+
+        <!-- Logged User Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-white" href="#" data-bs-toggle="dropdown">
+            Logged in as Samer
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" href="#">Profile</a></li>
+            <li><a class="dropdown-item" href="#">Settings</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Logout</a></li>
+          </ul>
+        </li>
+
+      </ul>
+
+    </div>
+  </div>
+</nav> 
+<!--Hero Section-->
+ <section class="hero-section d-flex align-items-center">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-6"></div>
+
+      <div class="col-lg-6 text-start">
+        <h2>Learn. Improve. Grow</h2>
+        <p>
+          Build your skills through job-ready programs and earn
+          your certification to propel your career.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--Serch Section -->
+<h4 class="Section-title text-center text-secondary mt-4 mb-4">Explore our courses catalogue</h4>
+<div class="search-wrapper mx-auto">
+<div class="input-group flex-nowrap">
+  <input type="text" class="form-control" placeholder="Search cours catalog" aria-label="Username" aria-describedby="addon-wrapping">
+  <span class="input-group-text" id="addon-wrapping">
+    <i class="bi bi-search text-secondary"></i>
+  </span>
+</div>
+</div>
+<!--button-->
+ <div class="d-flex justify-content-center gap-3 mt-4">
+
+  <button class="custom-btn btn-green">
+    Recent Courses
+  </button>
+
+  <button class="custom-btn btn-green-outline">
+    Featured category
+  </button>
+
+  <button class="custom-btn btn-green">
+    Recent Courses
+  </button>
+
+
+</div>
+
+<!--Recent-->
+<section class="py-4">
+  <div class="container">
+
+    <div class="row align-items-center">
+
+      
+      <div class="col-md-3">
+        <h4 class="fw-bold mb-0">Recent Courses</h4>
+      </div>
+
+      
+      <div class="col-md-6 border-start ps-4 text-muted small">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. In vehicula nunc in neque sollicitudin.
+      </div>
+
+      
+      <div class="col-md-3 text-md-end mt-3 mt-md-0">
+        <button class="custom-btn btn-green-outline text-black">
+          View all courses
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+  
+
+<div class="container py-5">
+  <div class="row g-4">
+
+    <!-- CARD 1 -->
+    <div class="col-lg-3 col-md-6 d-flex">
+      <div class="card course-card w-100">
+
+        <div class="position-relative">
+          <img src="assets/imges/card1.jpg" class="card-img-top course-img">
+        </div>
+
+        <div class="card-body d-flex flex-column">
+
+          <div class="d-flex align-items-center mb-3">
+            <img src="assets/imges/DC.jpg" class="instructor-img me-2">
+            <div>
+              <small class="text-muted d-block">Instructor</small>
+              <strong class="instructor-name">Dr. Harald Helfeger</strong>
+            </div>
+          </div>
+
+          <h6 class="course-title">
+            Effective use and understanding of clinical ...
+          </h6>
+
+          <p class="text-muted small flex-grow-1">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.Nulla dapi-bus iaculis sagittis
+          </p>
+          <button class="custom-btn btn-green">
+             Courses details
+             <span><i class="bi bi-arrow-right"></i></span>
+        </button>
+
+
+
+        </div>
+      </div>
+    </div>
+
+
+    <!-- CARD 2 -->
+    <div class="col-lg-3 col-md-6 d-flex">
+      <div class="card course-card w-100">
+
+        <div class="position-relative">
+          <img src="assets/imges/card2.jpg" class="card-img-top course-img">
+        </div>
+
+        <div class="card-body d-flex flex-column">
+
+          <div class="d-flex align-items-center mb-3">
+            <img src="assets/imges/DC.jpg" class="instructor-img me-2">
+            <div>
+              <small class="text-muted d-block">Instructor</small>
+              <strong class="instructor-name">Dr. Harald Helfeger</strong>
+            </div>
+          </div>
+
+          <h6 class="course-title">
+            Effective use and...
+          </h6>
+
+          <p class="text-muted small flex-grow-1">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+          </p>
+
+          <div class="price-box  ">
+            <span class="old-price">399$</span>
+            <span class="new-price">299$</span>
+         </div>
+         <button class="custom-btn btn-green-outline text-black ">
+           Courses details
+           <span><i class="bi bi-arrow-right"></i></span>
+          </button>
+       </div>
+      </div>
+
+    </div>
+  
+    <!-- CARD 3 -->
+      <div class="col-lg-3 col-md-6 d-flex">
+      <div class="card course-card w-100">
+
+        <div class="position-relative">
+          <img src="assets/imges/card3.jpg" class="card-img-top course-img">
+        </div>
+
+        <div class="card-body d-flex flex-column">
+
+          <div class="d-flex align-items-center mb-3">
+            <img src="assets/imges/DC.jpg" class="instructor-img me-2">
+            <div>
+              <small class="text-muted d-block">Instructor</small>
+              <strong class="instructor-name">Dr. Harald Helfeger</strong>
+            </div>
+          </div>
+
+          <h6 class="course-title">
+            Effective use and...
+          </h6>
+
+          <p class="text-muted small flex-grow-1">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+          </p>
+
+          <div class="price-box">
+            <span class="new-price">299$</span>
+         </div>
+         <button class="custom-btn btn-green-outline text-black">
+           Courses details
+           <span><i class="bi bi-arrow-right"></i></span>
+          </button>
+       </div>
+      </div>
+      </div>
+     
+
+    <!-- CARD 4 -->
+    <div class="col-lg-3 col-md-6 d-flex">
+      <div class="card course-card w-100">
+
+        <div class="position-relative">
+          <img src="assets/imges/card4.jpg" class="card-img-top course-img">
+        </div>
+
+        <div class="card-body d-flex flex-column">
+
+          <div class="d-flex align-items-center mb-3">
+            <img src="assets/imges/DC.jpg" class="instructor-img me-2">
+            <div>
+              <small class="text-muted d-block">Instructor</small>
+              <strong class="instructor-name">Dr. Harald Helfeger</strong>
+            </div>
+          </div>
+
+          <h6 class="course-title">
+            Effective use and...
+          </h6>
+
+          <p class="text-muted small flex-grow-1">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+          </p>
+
+          <div class="mb-3">
+            <span class="new-price ">149$</span>
+          </div>
+          <button class="custom-btn btn-green-outline text-black ">
+           Courses details
+           <span><i class="bi bi-arrow-right"></i></span>
+          </button>
+          
+        </div>
+
+      </div>
+    </div>
+  </div>
+  </div>
+  </div>
+</div>
+
+
+<!-- HERO / PRODUCTS SECTION -->
+
+<section class="soap-section py-5">
+
+  <div class="container position-relative">
+
+    
+    <img src="assets/imges/soab.jpg" class="w-100 rounded soap-img" alt="soap">
+
+    
+    <div class="soap-content">
+
+      <div class="row align-items-start">
+
+        
+        <div class="col-lg-6">
+
+          <h2 class="title fw-bold mb-3">
+            Beauty products <br> of your own!
+          </h2>
+
+          <p class="text-muted">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+            sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+          </p>
+
+        </div>
+
+
+        
+        <div class="col-lg-6">
+
+          <div class="row mb-3">
+
+            <div class="col-6 item"><i class="bi bi-check-circle-fill"></i>Pellentesque suscipit justo quis</div>
+            <div class="col-6 item"><i class="bi bi-check-circle-fill"></i>incididunt ut labore et</div>
+
+            <div class="col-6 item"><i class="bi bi-check-circle-fill"></i>Curabitur ac odio lacus</div>
+            <div class="col-6 item"><i class="bi bi-check-circle-fill"></i>Nulla ligula metus, maximus</div>
+
+            <div class="col-6 item"><i class="bi bi-check-circle-fill"></i>Nulla ligula metus, maximus</div>
+            <div class="col-6 item"><i class="bi bi-check-circle-fill"></i>Nulla ligula metus, maximus</div>
+
+          </div>
+
+          
+          <button class="btn btn-secondary rounded-pill px-4">
+            Read more
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!--section-->
+<section class="record-wrapper py-5">
+
+  <div class="container">
+
+    
+    <div class="row align-items-center mb-5">
+
+      
+      <div class="col-lg-4 text-center mb-4 mb-lg-0">
+        <img src="assets/imges/10years.jpg" class="img-fluid years-img" alt="">
+      </div>
+
+      
+      <div class="col-lg-3 mb-4 mb-lg-0">
+
+        <div class="stat-item d-flex align-items-center mb-4">
+          <img src="assets/imges/leaf.jpg" class="leaf me-3">
+          <div>
+            <h4 class="fw-bold mb-0">2K</h4>
+            <small>New products</small>
+          </div>
+        </div>
+
+        <div class="stat-item d-flex align-items-center mb-4">
+          <img src="assets/imges/leaf.jpg" class="leaf me-3">
+          <div>
+            <h4 class="fw-bold mb-0">100K</h4>
+            <small>Students</small>
+          </div>
+        </div>
+
+        <div class="stat-item d-flex align-items-center">
+          <img src="assets/imges/leaf.jpg" class="leaf me-3">
+          <div>
+            <h4 class="fw-bold mb-0">10K</h4>
+            <small>Students</small>
+          </div>
+        </div>
+
+      </div>
+
+      
+      <div class="col-lg-5">
+        <h2 class="track-title mb-3">Impressive track record</h2>
+        <p class="text-muted">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+          sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+        </p>
+      </div>
+
+    </div>
+
+
+    <!-- ===== Success Stories ===== -->
+
+    <h3 class="text-center mb-5">Softina Success Stories</h3>
+
+    <div class="row g-5 align-items-center">
+
+      <div class="col-lg-6">
+        <div class="d-flex align-items-center story-card">
+          <img src="assets/imges/girl1.jpg" class="story-img me-4">
+          <div>
+            <h5>Success Story Title</h5>
+            <p class="text-muted small">
+              lorem ipusm dolor sit amet consec-tetur adipicing elit sed do eiusmod tempor incideunt ut labore et dolore magna aliiquea .Quis ipsum suspending ultrices gravida.Risus commodo viverra maecenas as cums lacus vel facilisis
+            </p>
+            <a href="#" class="read-more">read more</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="d-flex align-items-center story-card">
+          <img src="assets/imges/girl2.jpg" class="story-img me-4">
+          <div>
+            <h5>Success Story Title</h5>
+            <p class="text-muted small">
+             lorem ipusm dolor sit amet consec-tetur adipicing elit sed do eiusmod tempor incideunt ut labore et dolore magna aliiquea .Quis ipsum suspending ultrices gravida.Risus commodo viverra maecenas as cums lacus vel facilisis
+            
+            </p>
+            <a href="#" class="read-more">read more</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- footer section -->
+<section class="contact-section py-5">
+  <div class="container">
+    <div class="row align-items-center">
+
+      
+      <div class="col-lg-6 mb-4 mb-lg-0">
+        <h2 class="mb-3">Get in touch</h2>
+
+        <p class="text-muted">
+           lorem ipusm dolor sit amet consec-tetur adipicing elit sed do 
+           eiusmod tempor incideunt ut labore et dolore magna aliiquea .Quis ipsum suspending ultrices gravida.Risus commodo viverra maecenas as cums lacus vel facilisis
+            
+        </p>
+
+        <div class="mt-4">
+          <h6 class="fw-bold">Address</h6>
+          <p class="text-muted mb-3">
+            Some Straße<br>
+            Munchen, 11230<br>
+            Germany
+          </p>
+
+          <h6 class="fw-bold">Phone</h6>
+          <p class="text-muted">
+            800-123-4567,<br>
+            Fax: 718-724-3312
+          </p>
+        </div>
+      </div>
+
+
+      
+      <div class="col-lg-6">
+
+        <div class="contact-box p-4">
+
+          <div class="mb-3">
+            <input type="text" class="form-control custom-input" placeholder="Enter your name">
+          </div>
+
+          <div class="mb-3">
+            <input type="email" class="form-control custom-input" placeholder="Your email address">
+          </div>
+
+          <div class="mb-3">
+            <textarea class="form-control custom-input" rows="5" placeholder="Comments"></textarea>
+          </div>
+          
+        </div>
+        <button class="custom-btn btn-green mt-4">
+             Send
+            
+        </button>
+        
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!--Footer 2 photo -->
+<section class="partners text-center py-4">
+  <div class="container">
+    <img src="assets/imges/footer.jpg" class="img-fluid partners-img" alt="">
+  </div>
+</section>
+<!--Footer 3 green -->
+
+<footer class="footer-green pt-5 position-relative">
+  <div class="container">
+
+    <div class="row text-white align-items-start">
+
+     
+      <div class="col-lg-3 col-md-6 mb-4">
+        <h6 class="fw-bold">SOCIÉTÉ</h6>
+        <ul class="list-unstyled footer-links">
+          <li>Contact</li>
+          <li>Presse</li>
+          <li>Recrutements</li>
+          <li>English</li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-md-6 mb-4">
+        <h6 class="fw-bold">Solutions</h6>
+        <ul class="list-unstyled footer-links">
+          <li>Plateformes d'apprentissage</li>
+          <li>Fonctionnalités</li>
+          <li>Mask</li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-md-6 mb-4">
+        <h6 class="fw-bold">Offres</h6>
+        <ul class="list-unstyled footer-links">
+          <li>Académiques</li>
+          <li>Organismes de formations</li>
+          <li>Entreprise</li>
+        </ul>
+      </div>
+
+      
+      <div class="col-lg-3 col-md-6 mb-4 text-lg-end">
+
+        <div class="mb-3">
+          <strong>trainer zone</strong><br>
+          <strong>Softina</strong>
+        </div>
+
+        
+        <div class="social-icons">
+          <i class="bi bi-twitter me-3"></i>
+          <i class="bi bi-instagram me-3"></i>
+          <i class="bi bi-youtube me-3"></i>
+          <i class="bi bi-facebook"></i>
+        </div>
+
+      </div>
+    </div>
+
+
+    
+    <div class="row footer-bottom mt-4 pt-3 text-white-50 small">
+      <div class="col-md-6 text-center text-md-start">
+        Copyright © 2022
+      </div>
+
+      <div class="col-md-6 text-center text-md-end">
+        All rights reserved. Worldwide.
+        <span class="ms-3">Contact us | Sitemap | Legal disclaimer</span>
+      </div>
+    </div>
+
+  </div>
+
+
+
+  <button class="chat-btn btn">
+    <i class="bi bi-chat-dots"></i>
+  </button>
+
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
